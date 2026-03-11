@@ -1,0 +1,40 @@
+# Add this to .vscode/settings.json:
+#
+#    "python.analysis.extraPaths": [
+#        "/Users/macintosh/UNM/unm_python_package"
+#    ],
+#
+# Then Command Palette -> Developer: Reload Window
+
+# ...........................................................
+
+# Initial setup....
+# 1. Add pyproject.toml:
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unm"
+version = "0.1.0"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+
+
+# 2. Install it at the root (where this file is) in the environment (e.g., dip):
+# python -m pip install -e .
+
+# pip install -e .
+
+# Now you can import from anywhere:
+# from my_package.utils import hello
+
+
+
+# To remove the package from your environment
+# (source files stay exactly where they are and
+# no leftovers except __pycache__ (harmless))
+# pip uninstall my_project
